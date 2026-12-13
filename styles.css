@@ -1,0 +1,19 @@
+.container {
+	display: flex;
+	flex-direction: column; /*to make the items go from top to bottom instead of left to right*/
+	justify-content: center;
+	align-items: center;
+	height: 50vh;
+}
+#btn-clicker{
+	background-color: green;
+	color: white;
+	padding: 50px 70px;
+	font-size:24pt;
+}
+#btn-clicker:hover{
+	background: #11d120;
+}
+#btn-clicker:active{
+	background: #0eb31b;
+}
